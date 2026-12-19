@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MitoDAM Finalized Wordmark: MIT + interlocking O/D infinity + AM (Non-Neon Platinum/Silver on Pitch-Black) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="MitoDAM">
+  <defs>
+    <linearGradient id="platinumStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#D7DCE5"/>
+      <stop offset="100%" stop-color="#B6C0CE"/>
+    </linearGradient>
+    <linearGradient id="glassSpecular" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#9AA5B4" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <!-- MIT -->
+  <g fill="#FFFFFF" font-family="Outfit, Inter, Segoe UI, sans-serif" font-weight="700" font-size="112" letter-spacing="6">
+    <text x="58" y="152">MIT</text>
+  </g>
+  <!-- Interlocking O/D Infinity Motif (Clean Non-Neon Platinum Glass) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer O/D continuous infinity ribbon -->
+    <path d="M 358 114
+             C 358 72, 396 54, 434 74
+             C 458 87, 470 105, 488 122
+             C 506 139, 520 156, 548 156
+             C 586 156, 610 132, 610 114
+             C 610 96, 586 72, 548 72
+             C 520 72, 506 89, 488 106
+             C 470 123, 458 141, 434 154
+             C 396 174, 358 156, 358 114 Z"
+          stroke="url(#platinumStroke)" stroke-width="18"/>
+    <!-- Vertical D spine integrated cleanly into the right infinity lobe -->
+    <path d="M 504 68 L 504 160" stroke="url(#glassSpecular)" stroke-width="14"/>
+    <!-- Subtle top-edge specular hairline -->
+    <path d="M 366 106 C 372 76, 404 62, 434 76" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.85"/>
+    <path d="M 526 74 C 562 66, 598 84, 602 108" stroke="#FFFFFF" stroke-width="3" stroke-opacity="0.80"/>
+  </g>
+  <!-- AM -->
+  <g fill="#FFFFFF" font-family="Outfit, Inter, Segoe UI, sans-serif" font-weight="700" font-size="112" letter-spacing="6">
+    <text x="646" y="152">AM</text>
+  </g>
+  <!-- Subtle RRO Subtext -->
+  <text x="480" y="206" text-anchor="middle" fill="#A1AAB8" font-family="Inter, Segoe UI, sans-serif" font-weight="600" font-size="18" letter-spacing="9">
+    REPAIR  •  RESTORE  •  ORGANIZE
+  </text>
+</svg>

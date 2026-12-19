@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MitoDAM Square App Icon Mark: Interlocking O/D Infinity Motif (Non-Neon Platinum Glass on Pitch-Black) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="MitoDAM Icon">
+  <defs>
+    <linearGradient id="bgPlate" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14161A"/>
+      <stop offset="50%" stop-color="#07080A"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="rimSpecular" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#D4DBE6"/>
+      <stop offset="100%" stop-color="#9BA5B5"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#bgPlate)" stroke="url(#rimSpecular)" stroke-width="6"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 102 256
+             C 102 184, 162 152, 224 190
+             C 248 205, 264 232, 286 256
+             C 308 280, 326 312, 366 312
+             C 406 312, 424 282, 424 256
+             C 424 230, 406 200, 366 200
+             C 326 200, 308 232, 286 256
+             C 264 280, 248 307, 224 322
+             C 162 360, 102 328, 102 256 Z"
+          stroke="url(#ribbon)" stroke-width="28"/>
+    <path d="M 304 194 L 304 318" stroke="#FFFFFF" stroke-width="22"/>
+    <path d="M 118 236 C 128 190, 174 170, 218 194" stroke="#FFFFFF" stroke-width="5" stroke-opacity="0.88"/>
+  </g>
+</svg>

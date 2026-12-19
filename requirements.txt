@@ -1,0 +1,28 @@
+# MitoDAM Cross-Architecture Dependencies (Windows ARM64 + Windows x86_64)
+# Always install with: pip install --only-binary=:all: -r requirements.txt
+PySide6>=6.8.0
+blake3>=0.4.1
+Pillow>=10.4.0
+imagehash>=4.3.1
+exifread>=3.0.0
+opencv-python-headless>=4.10.0
+# Build 2026-12-11 (vision model): ONNX Runtime powers Stage C neural
+# embeddings. win_arm64 wheels exist for CPython 3.12 (e.g. 1.32.0,
+# 16.0 MB) and win_amd64 likewise, so --only-binary installs cleanly on
+# both Windows targets. CPU (+ DirectML on Windows) comes from this
+# package; the Hexagon NPU needs the separate onnxruntime-qnn package
+# (win_arm64 cp312 wheel exists, 62.3 MB) — install it only on ARM64
+# builds, it has no win_amd64 wheel and is not in this file.
+onnxruntime>=1.20.0
+# Phase 1 (Master Plan, 2026-12-14): WinRT OCR is Signal 2 of two-signal
+# Utilities verification (Windows.Media.Ocr, on-device, offline). Windows
+# only — the platform markers keep Linux/macOS installs clean, and the
+# code degrades to "Signal 2 absent" (ambiguous, never confirmed) when
+# these are missing. Wheels exist for win_arm64 + win_amd64 cp312.
+winrt-runtime>=3.2.0; sys_platform == "win32"
+winrt-Windows.Media.Ocr>=3.2.0; sys_platform == "win32"
+winrt-Windows.Graphics.Imaging>=3.2.0; sys_platform == "win32"
+winrt-Windows.Storage>=3.2.0; sys_platform == "win32"
+winrt-Windows.Storage.Streams>=3.2.0; sys_platform == "win32"
+pyinstaller>=6.10.0
+pytest>=8.2.0

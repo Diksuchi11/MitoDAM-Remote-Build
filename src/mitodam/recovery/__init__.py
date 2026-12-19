@@ -1,0 +1,102 @@
+"""Clean-room, open-standards file-recovery package for MitoDAM.
+
+Provides strictly read-only metadata parsing (NTFS $MFT, FAT32, exFAT),
+sector/cluster-aligned raw signature carving, metadata-vs-raw reconciliation,
+SSD/TRIM & active-OS-volume safety guards, and explicit opt-in overwrite verification.
+"""
+
+from .engine import FileRecoveryEngine, reconcile_candidates
+from .metadata_parsers import (
+    ExFatMetadataParser,
+    Fat32MetadataParser,
+    NtfsMetadataParser,
+    decode_ntfs_runlist,
+    scan_filesystem_metadata,
+)
+from .models import (
+    CandidatePreview,
+    ClusterRun,
+    ExtractedFileAudit,
+    FileSignature,
+    FilesystemType,
+    HealthFlag,
+    ImageCaptureAudit,
+    RecoveredCandidate,
+    RecoverySource,
+    SafetyWarning,
+    ScanMode,
+    ScanReport,
+    ScanStats,
+    SignatureMatch,
+    TargetProfile,
+    WarningSeverity,
+    WipeVerificationResult,
+)
+from .raw_carver import RawSignatureCarver
+from .signatures import DEFAULT_SIGNATURES, SignatureRegistry
+from .storage import (
+    HONEST_ENGINE_LIMITATIONS,
+    ImageFileReader,
+    ReadOnlyBlockReader,
+    StorageReadError,
+    UnsafeTargetError,
+    Win32RawVolumeReader,
+    assert_safe_output_dir,
+    assess_target_safety,
+    capture_readonly_image,
+    detect_filesystem_from_boot_sector,
+    open_readonly_reader,
+    query_win32_trim_property,
+)
+from .wipe import (
+    REQUIRED_WIPE_CONFIRMATION_PHRASE,
+    SUPPORTED_WIPE_PRESETS,
+    WipeConfirmation,
+    verify_opt_in_overwrite,
+)
+
+__all__ = [
+    "CandidatePreview",
+    "ClusterRun",
+    "DEFAULT_SIGNATURES",
+    "ExFatMetadataParser",
+    "ExtractedFileAudit",
+    "Fat32MetadataParser",
+    "FileRecoveryEngine",
+    "FileSignature",
+    "FilesystemType",
+    "HONEST_ENGINE_LIMITATIONS",
+    "HealthFlag",
+    "ImageCaptureAudit",
+    "ImageFileReader",
+    "NtfsMetadataParser",
+    "REQUIRED_WIPE_CONFIRMATION_PHRASE",
+    "RawSignatureCarver",
+    "ReadOnlyBlockReader",
+    "RecoveredCandidate",
+    "RecoverySource",
+    "SUPPORTED_WIPE_PRESETS",
+    "SafetyWarning",
+    "ScanMode",
+    "ScanReport",
+    "ScanStats",
+    "SignatureMatch",
+    "SignatureRegistry",
+    "StorageReadError",
+    "TargetProfile",
+    "UnsafeTargetError",
+    "WarningSeverity",
+    "Win32RawVolumeReader",
+    "WipeConfirmation",
+    "WipeVerificationResult",
+    "assert_safe_output_dir",
+    "assess_target_safety",
+    "capture_readonly_image",
+    "decode_ntfs_runlist",
+    "detect_filesystem_from_boot_sector",
+    "open_readonly_reader",
+    "query_win32_trim_property",
+    "reconcile_candidates",
+    "scan_filesystem_metadata",
+    "verify_opt_in_overwrite",
+]

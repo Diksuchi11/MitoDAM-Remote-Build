@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=69.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mitodam"
+version = "0.3.6"
+description = "Local-first Windows ARM64 & x86_64 Digital Asset Management and full-drive restructuring suite"
+readme = "PLAN.md"
+requires-python = ">=3.12"
+dependencies = [
+    "PySide6>=6.8.0",
+    "blake3>=0.4.1",
+    "Pillow>=10.4.0",
+    "imagehash>=4.3.1",
+    "exifread>=3.0.0",
+    "opencv-python-headless>=4.10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.2.0",
+    "pyinstaller>=6.10.0",
+]
+
+[project.scripts]
+mitodam-recover = "mitodam.recovery.cli:main"
+
+[project.gui-scripts]
+mitodam = "mitodam.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+# Build 4: "data/*.json" added — the Build 2 events_taxonomy.json must
+# ship with the installed package, or load_events_taxonomy() cannot find
+# it outside a source checkout.
+mitodam = ["db/*.sql", "ui/theme/*.qss", "data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra -q"

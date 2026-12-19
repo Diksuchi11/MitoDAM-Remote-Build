@@ -1,0 +1,979 @@
+{
+  "coverage_note": "Proof set only — NOT full 195-country coverage. Detection is element/visual-signal based, never hard-coded to one culture: an event matches when its keywords appear in folder or file names OR when its visual_signals are observed in the pictures. Local-first: this file ships with the app, no network lookup. Phase D: universal categories with extensible alias data; add cultures by editing keywords, never code.",
+  "events": [
+    {
+      "cultures": [
+        "India (Telugu, Hindi)",
+        "Italy",
+        "Germany",
+        "France",
+        "USA",
+        "Mexico"
+      ],
+      "folder_name": "Engagement",
+      "handling": "celebration",
+      "id": "engagement",
+      "keywords": [
+        "engagement",
+        "engaged",
+        "fidanzamento",
+        "verlobt",
+        "verlobung",
+        "fiançailles",
+        "anillo de compromiso",
+        "nischayathartham",
+        "nischayam",
+        "roka",
+        "sagai"
+      ],
+      "name": "Engagement",
+      "visual_signals": [
+        "ring exchange",
+        "couple posing with ring",
+        "ring close-up",
+        "decorated stage with couple"
+      ]
+    },
+    {
+      "cultures": [
+        "India (Telugu, Hindi, Tamil, Kannada, Kerala)",
+        "Italy",
+        "Germany",
+        "France",
+        "USA",
+        "Mexico",
+        "Japan",
+        "Kazakhstan"
+      ],
+      "folder_name": "Wedding",
+      "handling": "celebration",
+      "id": "wedding",
+      "keywords": [
+        "wedding",
+        "marriage",
+        "matrimonio",
+        "nozze",
+        "hochzeit",
+        "mariage",
+        "boda",
+        "kalyanam",
+        "vivaham",
+        "shaadi",
+        "nikah"
+      ],
+      "name": "Wedding",
+      "visual_signals": [
+        "bride and groom together",
+        "wedding dress",
+        "ceremony aisle",
+        "wedding stage / mandap / altar"
+      ]
+    },
+    {
+      "cultures": [
+        "India (Telugu, Hindi)"
+      ],
+      "folder_name": "Haldi_Ceremony",
+      "handling": "celebration",
+      "id": "haldi",
+      "keywords": [
+        "haldi",
+        "pasupu",
+        "turmeric ceremony"
+      ],
+      "name": "Haldi Ceremony",
+      "visual_signals": [
+        "turmeric paste on skin",
+        "yellow clothing and marigold",
+        "turmeric bowls"
+      ]
+    },
+    {
+      "cultures": [
+        "India (Telugu, Hindi)"
+      ],
+      "folder_name": "Sangeet_Night",
+      "handling": "celebration",
+      "id": "sangeet",
+      "keywords": [
+        "sangeet",
+        "sangeetham",
+        "musical night"
+      ],
+      "name": "Sangeet Night",
+      "visual_signals": [
+        "evening dance performance",
+        "stage with musicians",
+        "festive dancing in traditional dress"
+      ]
+    },
+    {
+      "cultures": [
+        "India (Telugu, Hindi)"
+      ],
+      "folder_name": "Mehndi_Ceremony",
+      "handling": "celebration",
+      "id": "mehndi",
+      "keywords": [
+        "mehndi",
+        "mehendi",
+        "henna ceremony"
+      ],
+      "name": "Mehndi Ceremony",
+      "visual_signals": [
+        "henna designs on hands",
+        "henna application"
+      ]
+    },
+    {
+      "cultures": [
+        "India",
+        "Italy",
+        "Germany",
+        "France",
+        "USA",
+        "Mexico",
+        "Japan"
+      ],
+      "folder_name": "Birthday",
+      "handling": "celebration",
+      "id": "birthday",
+      "keywords": [
+        "birthday",
+        "birth anniversary",
+        "compleanno",
+        "geburtstag",
+        "anniversaire",
+        "cumpleaños",
+        "puttina roju",
+        "janmadinam"
+      ],
+      "name": "Birthday",
+      "visual_signals": [
+        "birthday cake with candles",
+        "balloons",
+        "birthday banner"
+      ]
+    },
+    {
+      "cultures": [
+        "India (Telugu, Hindi)",
+        "Italy",
+        "Germany",
+        "France",
+        "Mexico"
+      ],
+      "folder_name": "Death_Anniversary",
+      "handling": "respectful_private",
+      "handling_note": "Remembrance, not a celebration. Private by default: never used in highlights, shared albums or celebration-style folder naming, and never auto-shared.",
+      "id": "death_anniversary",
+      "keywords": [
+        "death anniversary",
+        "punya tithi",
+        "punyatithi",
+        "barsi",
+        "shraddha",
+        "memorial day",
+        "anniversario della morte",
+        "todestag",
+        "anniversaire de décès",
+        "aniversario luctuoso"
+      ],
+      "name": "Death Anniversary",
+      "visual_signals": [
+        "portrait with garland or candle",
+        "memorial gathering",
+        "framed portrait with flowers"
+      ]
+    },
+    {
+      "cultures": [
+        "India (Telugu, Hindi, Tamil, Kannada)",
+        "USA",
+        "Italy"
+      ],
+      "folder_name": "Movie_Audio_Launch",
+      "handling": "celebration",
+      "id": "movie_audio_launch",
+      "keywords": [
+        "audio launch",
+        "audio release",
+        "music launch",
+        "soundtrack launch",
+        "pre-release event",
+        "trailer launch",
+        "movie audio"
+      ],
+      "name": "Movie Audio Launch",
+      "visual_signals": [
+        "stage with movie poster backdrop",
+        "microphones and film cast on stage",
+        "audio CD / poster unveiling"
+      ]
+    },
+    {
+      "cultures": [
+        "All countries"
+      ],
+      "folder_name": "Passports_IDs",
+      "handling": "document_private",
+      "handling_note": "Gallery Utility collection, tag only. No MRZ, ID number or OCR text is stored; count only on the strip; generic placeholders; no cover thumbnail.",
+      "id": "passport_id",
+      "keywords": [
+        "passport",
+        "passaporto",
+        "reisepass",
+        "passeport",
+        "pasaporte",
+        "id card",
+        "carta d'identità",
+        "carta identita",
+        "aadhaar",
+        "aadhar",
+        "permesso",
+        "driving licence",
+        "patente"
+      ],
+      "name": "Passport / ID Collection",
+      "visual_signals": [
+        "document card shape (1.35–1.65:1 aspect, bright paper)",
+        "passport booklet cover"
+      ]
+    },
+    {
+      "cultures": [
+        "USA",
+        "Italy",
+        "Germany",
+        "France",
+        "Mexico",
+        "Japan"
+      ],
+      "folder_name": "Graduation",
+      "handling": "celebration",
+      "id": "graduation",
+      "keywords": [
+        "graduation",
+        "laurea",
+        "abschluss",
+        "remise des diplômes",
+        "graduación",
+        "convocation"
+      ],
+      "name": "Graduation Ceremony",
+      "visual_signals": [
+        "cap and gown",
+        "diploma held up",
+        "graduation cap toss"
+      ]
+    },
+    {
+      "cultures": [
+        "Italy",
+        "Germany",
+        "France",
+        "Mexico",
+        "USA"
+      ],
+      "folder_name": "Baptism",
+      "handling": "celebration",
+      "id": "baptism",
+      "keywords": [
+        "baptism",
+        "battesimo",
+        "taufe",
+        "baptême",
+        "bautizo"
+      ],
+      "name": "Baptism",
+      "visual_signals": [
+        "infant in white at a font",
+        "church baptism ceremony",
+        "godparents with infant"
+      ]
+    },
+    {
+      "cultures": [
+        "Germany"
+      ],
+      "folder_name": "Oktoberfest",
+      "handling": "celebration",
+      "id": "oktoberfest",
+      "keywords": [
+        "oktoberfest",
+        "volksfest",
+        "wiesn",
+        "beer festival"
+      ],
+      "name": "Oktoberfest",
+      "visual_signals": [
+        "beer tents",
+        "dirndl / lederhosen",
+        "beer steins"
+      ]
+    },
+    {
+      "cultures": [
+        "Kazakhstan"
+      ],
+      "folder_name": "Nauryz",
+      "handling": "celebration",
+      "id": "nauryz",
+      "keywords": [
+        "nauryz",
+        "nauruz",
+        "nowruz",
+        "spring equinox festival"
+      ],
+      "name": "Nauryz",
+      "visual_signals": [
+        "traditional Kazakh dress",
+        "dastarkhan feast table",
+        "yurt"
+      ]
+    },
+    {
+      "cultures": [
+        "Japan"
+      ],
+      "folder_name": "Hanami",
+      "handling": "celebration",
+      "id": "hanami",
+      "keywords": [
+        "hanami",
+        "cherry blossom",
+        "sakura",
+        "hanami picnic"
+      ],
+      "name": "Hanami (Cherry Blossom Viewing)",
+      "visual_signals": [
+        "cherry blossom trees in full bloom",
+        "picnic under blossom"
+      ]
+    },
+    {
+      "cultures": [
+        "Mexico"
+      ],
+      "folder_name": "Dia_de_los_Muertos",
+      "handling": "respectful_private",
+      "handling_note": "Day of the Dead remembrance. Respectful handling like Death Anniversary: private by default, never celebration-style naming.",
+      "id": "dia_de_los_muertos",
+      "keywords": [
+        "día de los muertos",
+        "dia de muertos",
+        "day of the dead",
+        "ofrenda",
+        "altar de muertos"
+      ],
+      "name": "Día de los Muertos",
+      "visual_signals": [
+        "ofrenda altar with marigolds",
+        "sugar skulls",
+        "marigold flowers and candles"
+      ]
+    },
+    {
+      "id": "wedding_ceremony_universal",
+      "name": "Wedding",
+      "folder_name": "Wedding",
+      "handling": "celebration",
+      "category": "life_event",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "wedding",
+        "nikah",
+        "kalyanam",
+        "matrimonio",
+        "hochzeit",
+        "mariage",
+        "boda",
+        "casamento",
+        "kekkonshiki",
+        "hunyin",
+        "svadba",
+        "dugun"
+      ],
+      "visual_signals": [
+        "bride and groom at ceremony",
+        "wedding attire couple"
+      ],
+      "semantic_anchors": [
+        "bride and groom at ceremony",
+        "wedding attire couple"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "funeral_memorial",
+      "name": "Funeral Memorial",
+      "folder_name": "Funeral_Memorial",
+      "handling": "respectful_private",
+      "category": "life_event",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "funeral",
+        "memorial service",
+        "janaza",
+        "antim sanskar",
+        "funerale",
+        "beerdigung",
+        "funerailles",
+        "funeral",
+        "soshiki",
+        "zangli"
+      ],
+      "visual_signals": [
+        "funeral gathering",
+        "coffin with flowers",
+        "mourners"
+      ],
+      "semantic_anchors": [
+        "funeral gathering",
+        "coffin with flowers",
+        "mourners"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "religious_festival",
+      "name": "Festival",
+      "folder_name": "Festival",
+      "handling": "celebration",
+      "category": "festival",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "diwali",
+        "eid",
+        "ramadan iftar",
+        "christmas",
+        "easter",
+        "hanukkah",
+        "vesak",
+        "songkran",
+        "lunar new year",
+        "navratri",
+        "pongal",
+        "onam",
+        "baisakhi"
+      ],
+      "visual_signals": [
+        "festival decorations lights",
+        "people celebrating festival"
+      ],
+      "semantic_anchors": [
+        "festival decorations lights",
+        "people celebrating festival"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "national_day_parade",
+      "name": "National Day",
+      "folder_name": "National_Day",
+      "handling": "celebration",
+      "category": "civic",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "independence day",
+        "republic day",
+        "national day",
+        "bastille day",
+        "fourth of july"
+      ],
+      "visual_signals": [
+        "parade flags crowd",
+        "national day celebration"
+      ],
+      "semantic_anchors": [
+        "parade flags crowd",
+        "national day celebration"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "trip_travel",
+      "name": "Trip",
+      "folder_name": "Trip",
+      "handling": "celebration",
+      "category": "travel",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "trip",
+        "vacation",
+        "holiday",
+        "viaggio",
+        "reise",
+        "voyage",
+        "viaje",
+        "yatra"
+      ],
+      "visual_signals": [
+        "landmark sightseeing",
+        "travel scenery",
+        "hotel resort"
+      ],
+      "semantic_anchors": [
+        "landmark sightseeing",
+        "travel scenery",
+        "hotel resort"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "concert_performance",
+      "name": "Concert",
+      "folder_name": "Concert",
+      "handling": "celebration",
+      "category": "performance",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "concert",
+        "live music",
+        "gig",
+        "concerto",
+        "konzert",
+        "concierto"
+      ],
+      "visual_signals": [
+        "stage performer crowd",
+        "concert lights audience"
+      ],
+      "semantic_anchors": [
+        "stage performer crowd",
+        "concert lights audience"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "sporting_event",
+      "name": "Sporting Event",
+      "folder_name": "Sporting_Event",
+      "handling": "celebration",
+      "category": "sport",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "match",
+        "tournament",
+        "marathon",
+        "race day",
+        "cricket match",
+        "football match"
+      ],
+      "visual_signals": [
+        "stadium crowd",
+        "athletes competing"
+      ],
+      "semantic_anchors": [
+        "stadium crowd",
+        "athletes competing"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "baby_shower_newborn",
+      "name": "Baby Shower",
+      "folder_name": "Baby_Shower",
+      "handling": "celebration",
+      "category": "life_event",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "baby shower",
+        "seemantham",
+        "godh bharai",
+        "newborn",
+        "baby naming",
+        "aqiqah",
+        "baptism party"
+      ],
+      "visual_signals": [
+        "baby shower decorations",
+        "newborn baby family"
+      ],
+      "semantic_anchors": [
+        "baby shower decorations",
+        "newborn baby family"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "anniversary",
+      "name": "Anniversary",
+      "folder_name": "Anniversary",
+      "handling": "celebration",
+      "category": "life_event",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "anniversary",
+        "wedding anniversary",
+        "silver jubilee",
+        "golden jubilee",
+        "anniversario",
+        "jahrestag"
+      ],
+      "visual_signals": [
+        "couple anniversary cake",
+        "anniversary celebration"
+      ],
+      "semantic_anchors": [
+        "couple anniversary cake",
+        "anniversary celebration"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "housewarming",
+      "name": "Housewarming",
+      "folder_name": "Housewarming",
+      "handling": "celebration",
+      "category": "life_event",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "housewarming",
+        "griha pravesham",
+        "new home",
+        "einweihung"
+      ],
+      "visual_signals": [
+        "new home celebration",
+        "housewarming ceremony"
+      ],
+      "semantic_anchors": [
+        "new home celebration",
+        "housewarming ceremony"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "school_university_event",
+      "name": "School Event",
+      "folder_name": "School_Event",
+      "handling": "celebration",
+      "category": "education",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "school function",
+        "annual day",
+        "convocation",
+        "prom",
+        "school trip"
+      ],
+      "visual_signals": [
+        "students stage performance",
+        "school ceremony"
+      ],
+      "semantic_anchors": [
+        "students stage performance",
+        "school ceremony"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "work_event",
+      "name": "Work Event",
+      "folder_name": "Work_Event",
+      "handling": "neutral",
+      "category": "work",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "office party",
+        "conference",
+        "team outing",
+        "farewell party"
+      ],
+      "visual_signals": [
+        "office team group photo",
+        "conference stage"
+      ],
+      "semantic_anchors": [
+        "office team group photo",
+        "conference stage"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "family_gathering",
+      "name": "Family Gathering",
+      "folder_name": "Family_Gathering",
+      "handling": "celebration",
+      "category": "family",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "family gathering",
+        "reunion",
+        "get together",
+        "family function"
+      ],
+      "visual_signals": [
+        "extended family group photo",
+        "family meal gathering"
+      ],
+      "semantic_anchors": [
+        "extended family group photo",
+        "family meal gathering"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "nature_outing",
+      "name": "Nature Outing",
+      "folder_name": "Nature_Outing",
+      "handling": "celebration",
+      "category": "outing",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "picnic",
+        "beach day",
+        "hiking",
+        "trek",
+        "camping"
+      ],
+      "visual_signals": [
+        "picnic outdoors",
+        "beach scenery people",
+        "mountain hike"
+      ],
+      "semantic_anchors": [
+        "picnic outdoors",
+        "beach scenery people",
+        "mountain hike"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "food_celebration",
+      "name": "Food Celebration",
+      "folder_name": "Food_Celebration",
+      "handling": "celebration",
+      "category": "food",
+      "cultures": [
+        "All countries (aliases extensible)"
+      ],
+      "keywords": [
+        "feast",
+        "banquet",
+        "dinner party",
+        "barbecue"
+      ],
+      "visual_signals": [
+        "banquet table feast",
+        "people dining celebration"
+      ],
+      "semantic_anchors": [
+        "banquet table feast",
+        "people dining celebration"
+      ],
+      "min_confidence": 0.25
+    },
+    {
+      "id": "wedding_reception",
+      "name": "Wedding Reception",
+      "folder_name": "Wedding_Reception",
+      "category": "life_milestone",
+      "handling": "celebration",
+      "cultures": [
+        "India (Telugu, Hindi, Tamil, Kannada)",
+        "Global"
+      ],
+      "keywords": [
+        "reception",
+        "wedding reception",
+        "marriage reception",
+        "banquet",
+        "walima"
+      ],
+      "visual_signals": [
+        "decorated reception stage",
+        "couple greeting guests",
+        "formal evening attire"
+      ],
+      "semantic_anchors": [
+        "wedding reception stage celebration with bride and groom"
+      ],
+      "min_confidence": 0.65
+    },
+    {
+      "id": "diwali",
+      "name": "Diwali",
+      "folder_name": "Diwali",
+      "category": "festival",
+      "handling": "celebration",
+      "cultures": [
+        "India"
+      ],
+      "keywords": [
+        "diwali",
+        "deepavali",
+        "deepawali",
+        "diyas",
+        "rangoli",
+        "lakshmi puja"
+      ],
+      "visual_signals": [
+        "lit oil lamps diyas",
+        "fireworks sparklers",
+        "colorful rangoli"
+      ],
+      "semantic_anchors": [
+        "diwali festival oil lamps diyas fireworks and traditional lights"
+      ],
+      "min_confidence": 0.65
+    },
+    {
+      "id": "sankranti",
+      "name": "Sankranti / Pongal",
+      "folder_name": "Sankranti_Pongal",
+      "category": "festival",
+      "handling": "celebration",
+      "cultures": [
+        "India (Telugu, Tamil, Kannada, Pan-India)"
+      ],
+      "keywords": [
+        "sankranti",
+        "sankranthi",
+        "makar sankranti",
+        "pongal",
+        "bhogi",
+        "kanuma",
+        "muggulu",
+        "lohri"
+      ],
+      "visual_signals": [
+        "kites flying",
+        "colorful muggulu kolam",
+        "pongal harvest pot",
+        "bonfire bhogi"
+      ],
+      "semantic_anchors": [
+        "sankranti pongal harvest festival kites and colorful muggulu"
+      ],
+      "min_confidence": 0.65
+    },
+    {
+      "id": "holi",
+      "name": "Holi",
+      "folder_name": "Holi",
+      "category": "festival",
+      "handling": "celebration",
+      "cultures": [
+        "India"
+      ],
+      "keywords": [
+        "holi",
+        "gulal",
+        "rangpanchami",
+        "holika",
+        "festival of colors"
+      ],
+      "visual_signals": [
+        "bright colored powder on faces",
+        "gulal clouds",
+        "festive outdoor crowd"
+      ],
+      "semantic_anchors": [
+        "holi festival of colors with vibrant gulal powder"
+      ],
+      "min_confidence": 0.65
+    },
+    {
+      "id": "ugadi",
+      "name": "Ugadi / Gudi Padwa",
+      "folder_name": "Ugadi",
+      "category": "festival",
+      "handling": "celebration",
+      "cultures": [
+        "India (Telugu, Kannada, Marathi)"
+      ],
+      "keywords": [
+        "ugadi",
+        "yugadi",
+        "gudi padwa",
+        "vishu",
+        "puthandu",
+        "telugu new year"
+      ],
+      "visual_signals": [
+        "mango leaf toranam",
+        "ugadi pachadi",
+        "traditional festive attire"
+      ],
+      "semantic_anchors": [
+        "ugadi gudi padwa indian new year traditional celebration"
+      ],
+      "min_confidence": 0.65
+    },
+    {
+      "id": "temple_pilgrimage",
+      "name": "Temple & Pilgrimage Trip",
+      "folder_name": "Temple_Pilgrimage",
+      "category": "travel_pilgrimage",
+      "handling": "cultural",
+      "cultures": [
+        "India",
+        "Global"
+      ],
+      "keywords": [
+        "temple",
+        "tirupati",
+        "tirumala",
+        "varanasi",
+        "kashi",
+        "shirdi",
+        "sabarimala",
+        "srisailam",
+        "yadadri",
+        "darshan",
+        "pilgrimage",
+        "yatra",
+        "mandir",
+        "kovil",
+        "devasthanam"
+      ],
+      "visual_signals": [
+        "temple gopuram architecture",
+        "pilgrimage shrine",
+        "traditional devotees"
+      ],
+      "semantic_anchors": [
+        "indian temple gopuram pilgrimage shrine and spiritual visit"
+      ],
+      "min_confidence": 0.65
+    }
+  ],
+  "handling_values": {
+    "celebration": "Normal event folder; may be shared or shown in Gallery.",
+    "document_private": "Identity document collection. Tag only — no MRZ, ID number or OCR text is ever stored.",
+    "respectful_private": "Remembrance event. Private by default, never celebration-style naming, never surfaced in shared views or highlights."
+  },
+  "name": "MitoDAM event taxonomy (proof set)",
+  "version": 1,
+  "schema_revision": "2.0-universal"
+}

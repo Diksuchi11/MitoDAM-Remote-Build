@@ -1,0 +1,70 @@
+# MitoDAM Windows builds — native ARM64 + x64
+# Runs only when started manually (Actions > Build Windows .exe > Run workflow).
+# - windows-11-arm job: native Windows ARM64 build on GitHub's ARM64 runner
+#   (PyInstaller cannot cross-compile; the .exe must be built on real ARM64).
+# - windows-latest job: native Windows x64 build (runs on ARM64 laptops via Prism).
+# Both jobs use the repo's own build scripts (scripts/build_arm64.ps1 /
+# scripts/build_x64.ps1), which verify the Python architecture, install
+# --only-binary wheels, run PyInstaller with scripts/mitodam.spec, zip the
+# bundle and write a SHA-256 file. Artifacts are kept 30 days.
+name: Build Windows .exe
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-arm64:
+    name: Windows ARM64 (native)
+    runs-on: windows-11-arm
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.12 (ARM64)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          architecture: arm64
+      - name: Download vision models (pinned, SHA-256 verified)
+        shell: pwsh
+        run: .\scripts\download_vision_models.ps1 -Tiers All
+      - name: Build ARM64 .exe
+        shell: pwsh
+        run: |
+          python -c "import platform; print(platform.machine())"
+          .\scripts\build_arm64.ps1
+      - name: Upload ARM64 bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: MitoDAM-win-arm64
+          path: |
+            dist/MitoDAM-win-arm64.zip
+            dist/MitoDAM-win-arm64.sha256
+          if-no-files-found: error
+          retention-days: 30
+
+  build-x64:
+    name: Windows x64 (Prism)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python 3.12 (x64)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          architecture: x64
+      - name: Download vision models (pinned, SHA-256 verified)
+        shell: pwsh
+        run: .\scripts\download_vision_models.ps1 -Tiers All
+      - name: Build x64 .exe
+        shell: pwsh
+        run: |
+          python -c "import platform; print(platform.machine())"
+          .\scripts\build_x64.ps1
+      - name: Upload x64 bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: MitoDAM-win-x64
+          path: |
+            dist/MitoDAM-win-x64.zip
+            dist/MitoDAM-win-x64.sha256
+          if-no-files-found: error
+          retention-days: 30
